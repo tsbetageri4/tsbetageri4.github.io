@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accenture | Trupti PI — Beyond Delivery</title>
+  <meta name="description" content="Accenture experience across PMO, resource management, SAP change governance, Jira administration and L2 operations.">
+  <style>
+    :root {
+      --navy: #14263d;
+      --beige: #f5f1e9;
+      --card: #fffdf9;
+      --gold: #c6a77a;
+      --text: #293548;
+      --muted: #687386;
+      --line: #e5ded2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--beige);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 20px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    nav a {
+      color: #e9edf2;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 75px 0 85px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.12;
+      max-width: 850px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #d8e0e9;
+      max-width: 780px;
+      font-size: 17px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      color: #e5eaf0;
+      font-size: 14px;
+    }
+
+    .meta strong {
+      color: var(--gold);
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    .intro {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 30px;
+      margin-top: -35px;
+      position: relative;
+    }
+
+    .intro p {
+      font-size: 16px;
+    }
+
+    .engagement-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 6px;
+    }
+
+    .card .subtitle {
+      color: #987a50;
+      font-size: 13px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .full-card {
+      grid-column: 1 / -1;
+    }
+
+    .capability-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .capability {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .capability h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-size: 19px;
+    }
+
+    .capability p {
+      color: var(--muted);
+    }
+
+    .highlight {
+      background: var(--navy);
+      color: white;
+      border-radius: 14px;
+      padding: 35px;
+      margin-top: 28px;
+    }
+
+    .highlight h2 {
+      color: white;
+      font-size: 25px;
+      margin-bottom: 14px;
+    }
+
+    .highlight p {
+      color: #d8e0e9;
+    }
+
+    .highlight ul {
+      margin-top: 15px;
+      color: #e8edf3;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--navy);
+      font-weight: bold;
+      margin-top: 25px;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 4px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 35px 0;
+      margin-top: 30px;
+    }
+
+    footer p {
+      color: #d8e0e9;
+      font-size: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 18px;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    @media (max-width: 700px) {
+      .engagement-grid,
+      .capability-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .full-card {
+        grid-column: auto;
+      }
+
+      .hero {
+        padding: 55px 0 65px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      .intro,
+      .card,
+      .capability {
+        padding: 22px;
+      }
+
+      nav {
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">Trupti PI <span>— Beyond Delivery</span></a>
+      <nav>
+        <a href="index.html#about">About</a>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#work">Case Studies</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Professional Experience · Accenture</div>
+        <h1>Bringing structure, governance and operational discipline to complex delivery environments.</h1>
+        <p>
+          My Accenture experience involved working across different client engagements,
+          supporting PMO operations, workforce mobilisation, SAP change governance,
+          Jira administration and application support. Each engagement brought a
+          different operational challenge and required a strong focus on coordination,
+          controls and execution.
+        </p>
+
+        <div class="meta">
+          <div>
+            <strong>Designation</strong>
+            Project Control Services Senior Analyst
+          </div>
+          <div>
+            <strong>Duration</strong>
+            April 2015 – November 2020
+          </div>
+          <div>
+            <strong>Experience Areas</strong>
+            PMO · Change Governance · Operations
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="intro">
+        <p>
+          During my time at Accenture, I supported multiple client engagements
+          with distinct responsibilities. My work ranged from financial and
+          project controls to large-scale resource onboarding, SAP transport
+          governance and operational support. The common thread across these
+          assignments was making delivery more structured, transparent and
+          accountable.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Client Engagements</div>
+        <h2>Different clients. Different delivery challenges.</h2>
+        <p>
+          The following engagements represent separate areas of responsibility
+          during my Accenture tenure.
+        </p>
+      </div>
+
+      <div class="engagement-grid">
+
+        <article class="card">
+          <h3>Philips</h3>
+          <div class="subtitle">PMO · Project Controls</div>
+          <p>
+            Supported PMO activities with a focus on financial tracking,
+            project reporting and maintaining visibility into delivery
+            performance.
+          </p>
+          <ul>
+            <li>Tracked project budgets, actuals and forecasts.</li>
+            <li>Performed variance analysis to highlight differences between planned and actual spend.</li>
+            <li>Managed accrual-related activities and financial tracking.</li>
+            <li>Prepared and consolidated reports using SAP module data.</li>
+            <li>Tracked project risks and supported stakeholder communication.</li>
+            <li>Helped maintain reporting discipline and visibility into project financials.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>DuPont</h3>
+          <div class="subtitle">Resource Management · Workforce Ramp-up</div>
+          <p>
+            Supported resource mobilisation and onboarding activities for a
+            workforce ramp-up involving approximately 1,000 people.
+          </p>
+          <ul>
+            <li>Created Resource Requirement Documents (RRDs) to capture resource requirements.</li>
+            <li>Tagged resources against the relevant RRDs.</li>
+            <li>Coordinated resource onboarding activities.</li>
+            <li>Facilitated system and project access for incoming resources.</li>
+            <li>Coordinated seating arrangements and onboarding dependencies.</li>
+            <li>Supported the operational coordination required to bring people into the project environment.</li>
+          </ul>
+        </article>
+
+        <article class="card full-card">
+          <h3>FMC</h3>
+          <div class="subtitle">Change and Compliance Management · SAP Solution Manager</div>
+          <p>
+            Worked in a change and compliance management function supporting
+            SAP transport administration and governance through SAP Solution
+            Manager (SolMan) and CHARM.
+          </p>
+          <ul>
+            <li>Coordinated SAP transport administration across SAP Security, PI/PO, ABAP, HCM and EHS.</li>
+            <li>Managed change request workflows, approvals and SAP CHARM sign-offs.</li>
+            <li>Supported the setup and administration of the Change Advisory Board (CAB) process.</li>
+            <li>Chaired Global CAB calls to facilitate change reviews and stakeholder alignment.</li>
+            <li>Performed change-related audit and compliance checks.</li>
+            <li>Coordinated emergency change processes and required approvals.</li>
+            <li>Supported post-implementation reviews to maintain change governance.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Additional Responsibilities</div>
+        <h2>Platform administration and operational delivery</h2>
+        <p>
+          Alongside client-specific responsibilities, I also worked across
+          Jira administration and L2 operational support.
+        </p>
+      </div>
+
+      <div class="capability-grid">
+
+        <article class="capability">
+          <h3>Jira Administration</h3>
+          <p>
+            Supported Jira configuration and administration to help teams
+            manage their work, maintain data quality and improve visibility
+            across delivery activities.
+          </p>
+          <ul>
+            <li>Managed Jira projects, users and permissions.</li>
+            <li>Configured workflows, custom fields and screen schemes.</li>
+            <li>Maintained permission schemes and notification schemes.</li>
+            <li>Created and maintained filters, dashboards and reports.</li>
+            <li>Supported data quality and backlog coordination with Product Leads and Business Analysts.</li>
+            <li>Provided user training and guidance.</li>
+            <li>Supported backups and scheduled administrative jobs.</li>
+          </ul>
+        </article>
+
+        <article class="capability">
+          <h3>L2 Operations Support</h3>
+          <p>
+            Coordinated operational support activities with a focus on
+            incident resolution, service commitments and communication
+            between technical teams and end users.
+          </p>
+          <ul>
+            <li>Supported incident, problem and change management processes.</li>
+            <li>Coordinated critical incident bridge calls.</li>
+            <li>Engaged relevant technical teams to drive issue resolution.</li>
+            <li>Tracked service-level commitments and follow-ups.</li>
+            <li>Obtained end-user confirmation following issue resolution.</li>
+            <li>Coordinated with external support teams when required.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="highlight">
+        <h2>What this experience shaped</h2>
+        <p>
+          These assignments helped build a strong foundation in the
+          operational and governance aspects of technology delivery.
+          They strengthened my ability to work across stakeholders,
+          maintain control over moving parts and bring clarity to
+          execution.
+        </p>
+        <ul>
+          <li>Financial tracking, forecasting and project controls.</li>
+          <li>Resource mobilisation and onboarding coordination.</li>
+          <li>Change governance, approvals and audit readiness.</li>
+          <li>Enterprise platform administration and process discipline.</li>
+          <li>Incident coordination and operational service delivery.</li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="index.html#work">← Back to all case studies</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Trupti PI — Beyond Delivery</strong></p>
+      <p>Connecting technology, people, governance and execution.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="jpmc.html">JPMC Wealth Management</a>
+        <a href="jpmc-aws.html">JPMC AWS Migration</a>
+        <a href="hsbc.html">HSBC</a>
+        <a href="accenture.html">Accenture</a>
+        <a href="here.html">HERE Technologies</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
