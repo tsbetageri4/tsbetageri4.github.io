@@ -2,185 +2,322 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trupti PI | Beyond Delivery</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f7f6f2;
-      color: #263445;
-      line-height: 1.6;
-    }
-    header {
-      padding: 24px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: white;
-    }
-    header strong { font-size: 20px; }
-    nav a {
-      margin-left: 22px;
-      color: #263445;
-      text-decoration: none;
-      font-size: 14px;
-    }
-    .hero {
-      padding: 105px 10%;
-      background: #263445;
-      color: white;
-    }
-    .eyebrow {
-      color: #d9b68c;
-      letter-spacing: 3px;
-      font-size: 12px;
-      font-weight: bold;
-    }
-    h1 {
-      font-size: clamp(42px, 7vw, 72px);
-      line-height: 1.1;
-      max-width: 800px;
-      margin: 20px 0;
-    }
-    .hero p {
-      max-width: 650px;
-      color: #dce2e8;
-      font-size: 18px;
-    }
-    .section {
-      padding: 65px 10%;
-      max-width: 1150px;
-      margin: auto;
-    }
-    h2 { font-size: 30px; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: white;
-      padding: 24px;
-      border-radius: 10px;
-      border: 1px solid #e8e5df;
-    }
-    .card h3 { margin-top: 0; }
-    .tag {
-      color: #966c45;
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 1px;
-    }
-    footer {
-      padding: 30px 10%;
-      background: #263445;
-      color: white;
-    }
-    a { color: #966c45; }
-    @media (max-width: 600px) {
-      header { align-items: flex-start; flex-direction: column; }
-      nav a { margin: 10px 12px 0 0; display: inline-block; }
-      .hero { padding: 70px 8%; }
-      .section { padding: 45px 8%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trupti PI | Beyond Delivery</title>
+<style>
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f6f2;
+  color: #263445;
+  line-height: 1.7;
+}
+
+header {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+nav a {
+  margin-left: 26px;
+  color: #263445;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #a47750; }
+
+.hero {
+  background: #263445;
+  color: white;
+  padding: 110px 10%;
+}
+
+.hero-inner {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: #d9b68c;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(46px, 7vw, 78px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  margin: 24px 0;
+}
+
+.hero p {
+  max-width: 690px;
+  color: #e0e5eb;
+  font-size: 18px;
+}
+
+.hero-note {
+  margin-top: 28px;
+  font-size: 14px !important;
+  color: #d9b68c !important;
+}
+
+.section {
+  width: 100%;
+  padding: 85px 10%;
+}
+
+.section-inner {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-label {
+  color: #a47750;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.intro {
+  font-size: 18px;
+  max-width: 850px;
+  color: #566170;
+}
+
+.soft-section { background: #eeece6; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e7e3dc;
+  border-radius: 8px;
+  transition: transform .2s ease;
+}
+
+.card:hover { transform: translateY(-4px); }
+
+.card h3 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.card p { color: #657080; }
+
+.card-label {
+  color: #a47750;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.project-number {
+  color: #b9a58e;
+  font-size: 14px;
+}
+
+.contact {
+  background: #263445;
+  color: white;
+}
+
+.contact p { color: #dce2e8; }
+
+.contact a {
+  color: #e1bd94;
+  text-decoration: none;
+}
+
+footer {
+  padding: 25px 10%;
+  background: #1c2938;
+  color: #dce2e8;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  nav a {
+    margin: 0 14px 0 0;
+    font-size: 13px;
+  }
+
+  .hero { padding: 75px 8%; }
+
+  .section { padding: 60px 8%; }
+
+  .grid { grid-template-columns: 1fr; }
+
+  h1 { letter-spacing: -1.5px; }
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <strong>Trupti PI.</strong>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#work">My Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+  <div class="logo">Trupti PI.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#work">My Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <section class="hero">
+<section class="hero">
+  <div class="hero-inner">
     <div class="eyebrow">TECHNOLOGY · TRANSFORMATION · OUTCOMES</div>
-    <h1>Beyond Delivery.</h1>
+    <h1>Beyond<br>Delivery.</h1>
     <p>
       I bring people, technology and business priorities together
       to turn complex programs into meaningful outcomes.
     </p>
-    <p>15 years of experience across technology, banking and transformation.</p>
-  </section>
+    <p class="hero-note">
+      15 years of experience across technology, banking and transformation.
+    </p>
+  </div>
+</section>
 
-  <section class="section" id="about">
-    <div class="tag">A LITTLE ABOUT ME</div>
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="section-label">A LITTLE ABOUT ME</div>
     <h2>Turning complexity into clarity.</h2>
-    <p>
+    <p class="intro">
       I'm Trupti, a technology and program delivery professional
       with experience across financial services, technology
       transformation, governance and cross-functional delivery.
     </p>
-    <p>
+    <p class="intro">
       I enjoy bringing structure to complex challenges, aligning
       diverse teams and creating the conditions for successful delivery.
+      My approach combines strategic thinking, practical execution
+      and a strong focus on business outcomes.
     </p>
-  </section>
+  </div>
+</section>
 
-  <section class="section" id="expertise">
-    <div class="tag">WHAT I BRING</div>
-    <h2>Areas of expertise</h2>
-    <div class="cards">
+<section class="section soft-section" id="expertise">
+  <div class="section-inner">
+    <div class="section-label">WHAT I BRING</div>
+    <h2>Connecting strategy to execution.</h2>
+    <div class="grid">
       <div class="card">
+        <div class="card-label">01 · LEADERSHIP</div>
         <h3>Program Leadership</h3>
-        <p>Planning, dependencies, milestones, risks and delivery governance.</p>
+        <p>Program planning, dependencies, milestones, delivery governance and executive reporting.</p>
       </div>
       <div class="card">
+        <div class="card-label">02 · TECHNOLOGY</div>
         <h3>Technology Transformation</h3>
-        <p>Driving adoption, coordinating change and aligning teams.</p>
+        <p>Driving adoption, coordinating technology change and aligning cross-functional teams.</p>
       </div>
       <div class="card">
+        <div class="card-label">03 · GOVERNANCE</div>
         <h3>Data Governance</h3>
         <p>Building knowledge of data ownership, quality, controls and accountability.</p>
       </div>
       <div class="card">
+        <div class="card-label">04 · COLLABORATION</div>
         <h3>Stakeholder Leadership</h3>
-        <p>Bringing business, technology and control teams together.</p>
+        <p>Bringing business, technology, risk and compliance stakeholders together.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" id="work">
-    <div class="tag">SELECTED EXPERIENCE</div>
-    <h2>Programs and transformations</h2>
-    <div class="cards">
+<section class="section" id="work">
+  <div class="section-inner">
+    <div class="section-label">SELECTED EXPERIENCE</div>
+    <h2>Programs, people and progress.</h2>
+    <p class="intro">
+      A selection of experiences that reflect how I approach
+      complex delivery and organizational change.
+    </p>
+    <div class="grid">
       <div class="card">
-        <h3>Wealth Management Technology</h3>
-        <p>Coordinating six Agile teams across a $10M technology portfolio, with a focus on delivery governance and dependencies.</p>
+        <div class="project-number">01 / WEALTH MANAGEMENT</div>
+        <h3>Technology Portfolio Delivery</h3>
+        <p>Coordinated six Agile teams across a $10M portfolio, focusing on milestone adherence, dependency management and delivery outcomes.</p>
       </div>
       <div class="card">
-        <h3>Banking Campaign Governance</h3>
-        <p>Coordinating approximately 20 campaigns per quarter, reaching a customer base of 1.2 million.</p>
+        <div class="project-number">02 / RETAIL BANKING</div>
+        <h3>Campaign Governance</h3>
+        <p>Coordinated approximately 20 campaigns per quarter, reaching a customer base of 1.2 million, with 96% on-time delivery.</p>
       </div>
       <div class="card">
-        <h3>Enterprise Tool Transformation</h3>
-        <p>Supporting the transition from Jira to Monday.com through workshops, stakeholder engagement and adoption support.</p>
+        <div class="project-number">03 / ENTERPRISE CHANGE</div>
+        <h3>Jira to Monday.com Transformation</h3>
+        <p>Supported enterprise adoption through stakeholder workshops, practical guidance, feedback and process improvements.</p>
       </div>
       <div class="card">
-        <h3>SAP Change Governance</h3>
-        <p>Coordinating change controls, corrective actions and validation in an enterprise SAP environment.</p>
+        <div class="project-number">04 / SAP GOVERNANCE</div>
+        <h3>Change and Compliance</h3>
+        <p>Coordinated SAP change governance, corrective actions, stakeholder approvals and validation in an enterprise environment.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" id="contact">
-    <div class="tag">LET'S CONNECT</div>
+<section class="section contact" id="contact">
+  <div class="section-inner">
+    <div class="section-label">LET'S CONNECT</div>
     <h2>Good outcomes begin with good conversations.</h2>
-    <p>Interested in technology program leadership, data governance and transformation.</p>
-    <p>Connect with me on <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>.</p>
-  </section>
+    <p>
+      Interested in technology program leadership,
+      data governance and transformation.
+    </p>
+    <p>
+      Find me on
+      <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>.
+    </p>
+  </div>
+</section>
 
-  <footer>
-    <strong>Trupti PI — Beyond Delivery.</strong>
-    <p>Technology. Transformation. Outcomes.</p>
-  </footer>
+<footer>
+  <div class="section-inner">
+    Trupti PI — Beyond Delivery.
+    <br>Technology. Transformation. Outcomes.
+  </div>
+</footer>
 
 </body>
 </html>
+
