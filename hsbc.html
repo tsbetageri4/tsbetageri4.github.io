@@ -2,1124 +2,570 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="HSBC retail banking delivery leadership case study covering campaign delivery, data and messaging workstreams, governance and cross-functional program coordination.">
-  <title>HSBC | Retail Banking Delivery Leadership — Trupti PI</title>
-
-  <style>
-    :root {
-      --navy: #14283f;
-      --navy-light: #203b57;
-      --cream: #f5f1e9;
-      --paper: #fffefa;
-      --beige: #d9c6a5;
-      --gold: #b99a68;
-      --ink: #263442;
-      --muted: #687582;
-      --line: #e5dfd4;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--cream);
-      color: var(--ink);
-      line-height: 1.7;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
-
-    header {
-      background: var(--navy);
-      color: var(--white);
-      padding: 20px 0;
-    }
-
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 19px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-
-    .brand span {
-      color: var(--beige);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 25px;
-      font-size: 13px;
-      color: #dce3e9;
-    }
-
-    .nav-links a:hover {
-      color: var(--beige);
-    }
-
-    .hero {
-      background: var(--navy);
-      color: var(--white);
-      padding: 76px 0 82px;
-    }
-
-    .eyebrow {
-      color: var(--beige);
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      max-width: 850px;
-      font-size: clamp(34px, 5vw, 54px);
-      line-height: 1.13;
-      letter-spacing: -1.5px;
-      margin-bottom: 24px;
-    }
-
-    .hero-description {
-      max-width: 760px;
-      color: #d8e0e7;
-      font-size: 17px;
-      line-height: 1.8;
-      margin-bottom: 30px;
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 25px;
-    }
-
-    .meta-pill {
-      border: 1px solid rgba(255,255,255,0.25);
-      border-radius: 30px;
-      padding: 8px 15px;
-      font-size: 12px;
-      color: #e4e9ed;
-    }
-
-    .back-link {
-      display: inline-block;
-      margin-top: 32px;
-      color: var(--beige);
-      font-size: 13px;
-    }
-
-    main {
-      padding: 55px 0 85px;
-    }
-
-    section {
-      margin-bottom: 58px;
-      scroll-margin-top: 30px;
-    }
-
-    .section-number {
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      margin-bottom: 8px;
-    }
-
-    h2 {
-      color: var(--navy);
-      font-size: 29px;
-      line-height: 1.3;
-      margin-bottom: 18px;
-      letter-spacing: -0.5px;
-    }
-
-    h3 {
-      color: var(--navy);
-      font-size: 17px;
-      margin-bottom: 10px;
-    }
-
-    p {
-      margin-bottom: 14px;
-    }
-
-    .intro {
-      font-size: 17px;
-      color: #465461;
-      max-width: 900px;
-    }
-
-    .highlight {
-      color: var(--navy);
-      font-weight: 700;
-    }
-
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-      margin-top: 24px;
-    }
-
-    .card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 25px;
-    }
-
-    .card p:last-child {
-      margin-bottom: 0;
-    }
-
-    .team-label {
-      display: inline-block;
-      color: #806744;
-      background: #f1e8d8;
-      border-radius: 20px;
-      padding: 5px 11px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .metric-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 25px;
-    }
-
-    .metric {
-      background: var(--navy);
-      color: var(--white);
-      border-radius: 12px;
-      padding: 23px 18px;
-    }
-
-    .metric strong {
-      display: block;
-      color: var(--beige);
-      font-size: 29px;
-      line-height: 1.2;
-      margin-bottom: 8px;
-    }
-
-    .metric span {
-      color: #e0e6eb;
-      font-size: 12px;
-      line-height: 1.5;
-      display: block;
-    }
-
-    .note {
-      color: var(--muted);
-      font-size: 12px;
-      margin-top: 12px;
-    }
-
-    .initiative-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 22px;
-    }
-
-    .initiative {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 19px;
-      color: var(--navy);
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    .initiative small {
-      display: block;
-      color: var(--muted);
-      font-weight: 400;
-      font-size: 12px;
-      margin-top: 6px;
-    }
-
-    .workstream {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 26px;
-      margin-top: 18px;
-    }
-
-    .workstream-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 15px;
-    }
-
-    .tool-tag {
-      color: #806744;
-      background: #f1e8d8;
-      border-radius: 20px;
-      padding: 5px 11px;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .step {
-      background: #f5f1e9;
-      border-radius: 8px;
-      padding: 14px;
-      min-height: 105px;
-    }
-
-    .step-number {
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 700;
-      margin-bottom: 7px;
-    }
-
-    .step strong {
-      display: block;
-      color: var(--navy);
-      font-size: 13px;
-      line-height: 1.45;
-    }
-
-    .step p {
-      color: var(--muted);
-      font-size: 11px;
-      line-height: 1.5;
-      margin: 5px 0 0;
-    }
-
-    .responsibility-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .responsibility {
-      background: var(--paper);
-      border-left: 3px solid var(--gold);
-      padding: 17px 19px;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .responsibility strong {
-      color: var(--navy);
-      display: block;
-      margin-bottom: 5px;
-      font-size: 14px;
-    }
-
-    .responsibility p {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0;
-    }
-
-    .callout {
-      background: var(--navy);
-      color: var(--white);
-      padding: 30px;
-      border-radius: 12px;
-      margin-top: 22px;
-    }
-
-    .callout h3 {
-      color: var(--beige);
-    }
-
-    .callout p {
-      color: #e1e7ec;
-      margin-bottom: 0;
-    }
-
-    .outcome-list {
-      list-style: none;
-      margin-top: 18px;
-    }
-
-    .outcome-list li {
-      padding: 14px 0 14px 27px;
-      border-bottom: 1px solid var(--line);
-      position: relative;
-    }
-
-    .outcome-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .capability-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .capability-tags span {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      padding: 9px 15px;
-      color: var(--navy);
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .learning {
-      background: #eee6d8;
-      padding: 30px;
-      border-radius: 12px;
-    }
-
-    .learning p {
-      color: #48535d;
-      font-size: 16px;
-      margin-bottom: 0;
-    }
-
-    footer {
-      background: var(--navy);
-      color: #dce3e9;
-      padding: 35px 0;
-      text-align: center;
-      font-size: 12px;
-    }
-
-    footer a {
-      color: var(--beige);
-    }
-
-    @media (max-width: 800px) {
-      .metric-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .initiative-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .steps {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 600px) {
-      .nav {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .nav-links {
-        flex-wrap: wrap;
-        gap: 15px;
-      }
-
-      .hero {
-        padding: 55px 0 60px;
-      }
-
-      .hero-description {
-        font-size: 15px;
-      }
-
-      .card-grid,
-      .responsibility-grid,
-      .initiative-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .metric-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .steps {
-        grid-template-columns: 1fr;
-      }
-
-      .workstream-header {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      h2 {
-        font-size: 25px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Retail banking campaign delivery and change adoption at HSBC — Trupti PI portfolio">
+<title>HSBC Delivery and Change Adoption | Trupti PI</title>
+
+<style>
+:root {
+  --navy: #14263d;
+  --ink: #273746;
+  --muted: #687582;
+  --paper: #f5f1e9;
+  --card: #fffdf9;
+  --line: #e5ded2;
+  --gold: #c6a77a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 Inter, Arial, sans-serif;
+}
+a { color: inherit; }
+.wrap {
+  width: min(1120px, calc(100% - 40px));
+  margin: auto;
+}
+header, .hero, footer {
+  background: var(--navy);
+  color: #fff;
+}
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff22;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-decoration: none;
+}
+.brand span { color: var(--gold); }
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+nav a, .footerlinks a {
+  color: #e8edf1;
+  text-decoration: none;
+  font-size: .9rem;
+}
+.hero { padding: 76px 0 78px; }
+.eyebrow {
+  color: var(--gold);
+  font-size: .73rem;
+  letter-spacing: .16em;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  max-width: 900px;
+  margin: 0 0 18px;
+}
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.15;
+  color: var(--navy);
+  margin: 0 0 15px;
+  letter-spacing: -.03em;
+}
+h3 {
+  color: var(--navy);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+p { margin: 0 0 14px; }
+.intro {
+  max-width: 790px;
+  color: #e2e8ed;
+  font-size: 1.1rem;
+}
+.pills {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.pill {
+  border: 1px solid #ffffff44;
+  border-radius: 99px;
+  padding: 5px 12px;
+  font-size: .8rem;
+  color: #f4eee5;
+}
+main { padding: 52px 0 76px; }
+.section { margin-bottom: 52px; }
+.lead {
+  max-width: 850px;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 23px;
+  box-shadow: 0 7px 22px #1c2c3a08;
+}
+.card p { color: var(--muted); }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 25px 0;
+}
+.fact {
+  background: #ffffff12;
+  border: 1px solid #ffffff28;
+  padding: 15px;
+  border-radius: 12px;
+}
+.fact strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #fff;
+}
+.fact span {
+  font-size: .8rem;
+  color: #dce3e9;
+}
+.callout {
+  background: #eee7dc;
+  border-left: 3px solid var(--gold);
+  padding: 15px 18px;
+  border-radius: 0 10px 10px 0;
+  margin: 20px 0;
+}
+.muted { color: var(--muted); }
+ul {
+  padding-left: 21px;
+  margin: 10px 0;
+}
+li { margin: 7px 0; }
+.process {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+.step {
+  background: #eee7dc;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 9px 12px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+footer { padding: 27px 0; }
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.foot p {
+  margin: 0;
+  color: #cbd4dc;
+  font-size: .87rem;
+}
+.footerlinks {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  nav { gap: 12px; }
+  .hero { padding: 56px 0; }
+  .grid, .three { grid-template-columns: 1fr; }
+  .facts { grid-template-columns: 1fr; }
+  .wrap { width: calc(100% - 30px); }
+  main { padding: 40px 0 58px; }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="container nav">
-      <a class="brand" href="index.html">Trupti PI <span>— Beyond Delivery</span></a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      TRUPTI <span>PI</span> — BEYOND DELIVERY
+    </a>
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#work">Selected Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#experience">Experience</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">HSBC · UK DATA AND ANALYTICS</p>
+
+    <h1>Coordinating retail banking campaigns from brief to launch</h1>
+
+    <p class="intro">
+      Delivery Lead responsibilities across Unsecured Lending and
+      First Direct campaign teams, aligning business, analytics,
+      data, messaging and control stakeholders around campaign
+      commitments and execution.
+    </p>
+
+    <div class="pills">
+      <span class="pill">Delivery Lead</span>
+      <span class="pill">Retail Banking</span>
+      <span class="pill">Campaign Governance</span>
+      <span class="pill">Change Adoption</span>
     </div>
-  </header>
+  </div>
+</section>
 
-  <div class="hero">
-    <div class="container">
-      <div class="eyebrow">Retail Banking | Delivery Leadership | Campaign Operations</div>
+<main>
+<div class="wrap">
 
-      <h1>Orchestrating retail banking delivery across campaigns and strategic initiatives.</h1>
+<section class="section">
+  <p class="eyebrow">ENGAGEMENT CONTEXT</p>
+  <h2>Two teams. Multiple campaigns. Shared delivery discipline.</h2>
 
-      <p class="hero-description">
-        Leading cross-functional delivery across two distinct retail banking teams —
-        Unsecured Lending and First Direct — coordinating quarterly priorities,
-        campaign execution, data and messaging workstreams, stakeholder approvals,
-        resource trade-offs and delivery governance.
-      </p>
+  <p class="lead">
+    I coordinated campaign delivery across two distinct retail
+    banking teams. Each team had its own campaign pipeline,
+    customer audience and delivery commitments. My role was
+    to bring structure to planning, align workstream owners,
+    make dependencies visible and maintain delivery progress.
+  </p>
 
-      <div class="hero-meta">
-        <span class="meta-pill">Assistant Director – Data and Analytics</span>
-        <span class="meta-pill">Delivery Lead</span>
-        <span class="meta-pill">Retail Banking</span>
-        <span class="meta-pill">Data & Campaign Delivery</span>
-      </div>
-
-      <a class="back-link" href="index.html">← Back to portfolio</a>
+  <div class="facts">
+    <div class="fact">
+      <strong>~20</strong>
+      <span>Unsecured Lending campaigns per quarter</span>
+    </div>
+    <div class="fact">
+      <strong>~15</strong>
+      <span>First Direct campaigns per quarter</span>
+    </div>
+    <div class="fact">
+      <strong>96%</strong>
+      <span>Overall on-time delivery across campaign scope</span>
     </div>
   </div>
 
-  <main class="container">
-
-    <!-- 01: Context -->
-    <section id="context">
-      <div class="section-number">01 — PROGRAM CONTEXT</div>
-      <h2>Managing delivery across two distinct retail banking teams</h2>
-
-      <p class="intro">
-        As Assistant Director – Data and Analytics, I acted as a Delivery Lead
-        across two separate retail banking teams: <span class="highlight">Unsecured Lending</span>
-        and <span class="highlight">First Direct</span>.
-        The work involved coordinating campaign delivery through multiple
-        business and technology functions, with different activities progressing
-        in parallel across Analytics, Data, Messaging, Marketing and Product.
-      </p>
-
-      <div class="card-grid">
-        <div class="card">
-          <span class="team-label">Team 01</span>
-          <h3>Unsecured Lending</h3>
-          <p>
-            Coordinated a quarterly campaign pipeline of approximately
-            20 campaigns, supporting an addressable customer base of
-            approximately 1.2 million.
-          </p>
-        </div>
-
-        <div class="card">
-          <span class="team-label">Team 02</span>
-          <h3>First Direct</h3>
-          <p>
-            Coordinated a separate quarterly campaign pipeline of approximately
-            15 campaigns, also supporting an addressable customer base of
-            approximately 1.2 million.
-          </p>
-        </div>
-      </div>
-
-      <div class="metric-grid">
-        <div class="metric">
-          <strong>~20</strong>
-          <span>Unsecured Lending campaigns per quarter</span>
-        </div>
-
-        <div class="metric">
-          <strong>~15</strong>
-          <span>First Direct campaigns per quarter</span>
-        </div>
-
-        <div class="metric">
-          <strong>1.2M</strong>
-          <span>Unsecured Lending addressable customer base</span>
-        </div>
-
-        <div class="metric">
-          <strong>1.2M</strong>
-          <span>First Direct addressable customer base</span>
-        </div>
-      </div>
-
-      <p class="note">
-        These are separate team-level figures. The addressable customer base
-        represents the potential campaign audience, not the number of customers
-        reached by every individual campaign.
-      </p>
-    </section>
-
-    <!-- 02: Portfolio -->
-    <section id="initiatives">
-      <div class="section-number">02 — INITIATIVE PORTFOLIO</div>
-      <h2>Coordinating a varied portfolio of campaign initiatives</h2>
-
+  <div class="grid">
+    <div class="card">
+      <h3>Unsecured Lending</h3>
       <p>
-        Alongside recurring campaign delivery, I coordinated initiatives
-        involving Data, Messaging, Marketing and Product Owners. These
-        initiatives required alignment of business requirements, delivery
-        milestones, dependencies and approvals.
-      </p>
-
-      <div class="initiative-grid">
-        <div class="initiative">
-          Rewards Points
-          <small>Campaign initiative</small>
-        </div>
-
-        <div class="initiative">
-          Installment Plan
-          <small>Campaign initiative</small>
-        </div>
-
-        <div class="initiative">
-          Simplification
-          <small>Business initiative</small>
-        </div>
-
-        <div class="initiative">
-          Digital Wallet – Card on Its Way
-          <small>Customer communication initiative</small>
-        </div>
-
-        <div class="initiative">
-          Service Disruption
-          <small>Customer communication initiative</small>
-        </div>
-
-        <div class="initiative">
-          30- and 60-day Harmonisation
-          <small>Harmonisation initiative</small>
-        </div>
-      </div>
-
-      <p class="note">
-        Examples of initiatives coordinated across the delivery environment;
-        they are not intended to imply that every initiative belonged to both teams.
-      </p>
-    </section>
-
-    <!-- 03: Role -->
-    <section id="role">
-      <div class="section-number">03 — MY ROLE</div>
-      <h2>Connecting business priorities with execution</h2>
-
-      <p>
-        My responsibility was to create delivery alignment across business
-        stakeholders and the teams responsible for preparing data, building
-        campaign outputs and developing customer communications.
-      </p>
-
-      <div class="responsibility-grid">
-        <div class="responsibility">
-          <strong>Quarterly planning</strong>
-          <p>
-            Coordinated quarterly planning, translated agreed priorities into
-            trackable milestones and maintained visibility of delivery commitments.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Cross-functional coordination</strong>
-          <p>
-            Worked across Analytics, Data, Messaging, Marketing and Product
-            Owners to align inputs, dependencies and delivery timelines.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Milestone and dependency management</strong>
-          <p>
-            Tracked campaign briefs, data readiness, audit, testing, content
-            approvals and deployment milestones using Jira and Monday.com.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Stakeholder approvals</strong>
-          <p>
-            Coordinated Marketing and Product sign-offs, Legal and Compliance
-            disclosure approvals, and seed communication verification.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Resource and priority alignment</strong>
-          <p>
-            Facilitated discussions on capacity, existing commitments and
-            delivery trade-offs when mandatory ad hoc work entered the pipeline.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Delivery reporting and visibility</strong>
-          <p>
-            Used metrics, dashboards and AI-enabled productivity tools to
-            support reporting, information summaries and delivery trend analysis.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04: Delivery model -->
-    <section id="delivery-model">
-      <div class="section-number">04 — DELIVERY OPERATING MODEL</div>
-      <h2>Coordinating connected data and messaging workstreams</h2>
-
-      <p>
-        Campaign delivery depended on multiple teams completing their inputs
-        in the right sequence. Analytics prepared the base audience data,
-        Data worked on campaign inclusions, exclusions and segmentation,
-        while Messaging developed customer communications in parallel.
-      </p>
-
-      <div class="workstream">
-        <div class="workstream-header">
-          <h3>Data and campaign audience workstream</h3>
-          <span class="tool-tag">In-house CIM platform</span>
-        </div>
-
-        <p>
-          The Analytics team provided the base customer data. The Data team
-          used this input to apply campaign-specific inclusions, exclusions
-          and segmentation before sending the output for audit.
-        </p>
-
-        <div class="steps">
-          <div class="step">
-            <div class="step-number">STEP 01</div>
-            <strong>Feasibility assessment</strong>
-            <p>Assess campaign feasibility and requirements.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 02</div>
-            <strong>Campaign brief and PO sign-off</strong>
-            <p>Brief prepared and approved by the Product Owner.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 03</div>
-            <strong>Analytics base data</strong>
-            <p>Analytics provides the underlying customer data.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 04</div>
-            <strong>Data build in CIM</strong>
-            <p>Apply inclusions, exclusions and segmentation.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 05</div>
-            <strong>Audit</strong>
-            <p>Campaign data output moves through audit.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 06</div>
-            <strong>Testing</strong>
-            <p>Coordinate testing milestones and readiness.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 07</div>
-            <strong>Deployment readiness</strong>
-            <p>Track completion of required delivery activities.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 08</div>
-            <strong>Deployment</strong>
-            <p>Coordinate the campaign release milestone.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="workstream">
-        <div class="workstream-header">
-          <h3>Messaging and customer communication workstream</h3>
-          <span class="tool-tag">Adobe Experience Manager (AEM)</span>
-        </div>
-
-        <p>
-          Messaging worked from the content received from Marketing to develop
-          the campaign communications in AEM. Communications covered email,
-          SMS, MC and in-app modal channels.
-        </p>
-
-        <div class="steps">
-          <div class="step">
-            <div class="step-number">STEP 01</div>
-            <strong>Marketing content</strong>
-            <p>Receive campaign communication content from Marketing.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 02</div>
-            <strong>Messaging build</strong>
-            <p>Develop channel content in AEM.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 03</div>
-            <strong>Legal and Compliance</strong>
-            <p>Obtain approval for required disclosures.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 04</div>
-            <strong>Seed verification</strong>
-            <p>Send seed communications to Product and Marketing.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 05</div>
-            <strong>Stakeholder approval</strong>
-            <p>Coordinate verification and required approvals.</p>
-          </div>
-
-          <div class="step">
-            <div class="step-number">STEP 06</div>
-            <strong>Deployment</strong>
-            <p>Track communication readiness for release.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="callout">
-        <h3>My delivery focus</h3>
-        <p>
-          The key was to keep the data and messaging activities aligned.
-          A campaign could not progress smoothly if audience data, campaign
-          approvals, communication content or disclosure sign-offs were delayed.
-          I maintained visibility of these dependencies and coordinated
-          stakeholders around the required milestones.
-        </p>
-      </div>
-    </section>
-
-    <!-- 05: Governance -->
-    <section id="governance">
-      <div class="section-number">05 — GOVERNANCE AND CONTROLS</div>
-      <h2>Making campaign milestones and approvals visible</h2>
-
-      <p>
-        Campaign delivery involved several business and control checkpoints.
-        I coordinated these milestones so that stakeholders could understand
-        what was completed, what was pending and where a dependency needed
-        attention.
-      </p>
-
-      <div class="card-grid">
-        <div class="card">
-          <h3>Jira</h3>
-          <p>
-            Used to track delivery activities and milestones within the
-            team's delivery process.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Monday.com</h3>
-          <p>
-            Used to maintain visibility of campaign milestones, dates,
-            dependencies and stakeholder progress.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Business approvals</h3>
-          <p>
-            Coordinated Marketing and Product Owner sign-offs at the
-            appropriate points in the campaign lifecycle.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Control checkpoints</h3>
-          <p>
-            Tracked audit, Legal and Compliance disclosure approvals,
-            seed verification and testing milestones.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06: Prioritisation -->
-    <section id="prioritisation">
-      <div class="section-number">06 — PRIORITISATION AND TRADE-OFFS</div>
-      <h2>Managing mandatory requests alongside planned commitments</h2>
-
-      <p>
-        Quarterly planning established the delivery pipeline, but mandatory
-        ad hoc initiatives could enter during the quarter and compete for
-        available resources. These requests created pressure on existing
-        commitments and required timely conversations about capacity and priorities.
-      </p>
-
-      <div class="card">
-        <h3>How I approached the trade-offs</h3>
-
-        <ul class="outcome-list">
-          <li>
-            Brought relevant stakeholders and Product Owners together to
-            understand the incoming mandatory requirement.
-          </li>
-          <li>
-            Reviewed available resources and existing project and campaign
-            commitments.
-          </li>
-          <li>
-            Facilitated discussions on delivery feasibility, capacity
-            constraints and potential impact on planned milestones.
-          </li>
-          <li>
-            Helped identify feasible delivery options and reprioritisation
-            recommendations.
-          </li>
-          <li>
-            Supported Product Owners with the information needed to make
-            final prioritisation decisions.
-          </li>
-        </ul>
-      </div>
-
-      <p class="note">
-        Final prioritisation decisions rested with the Product Owners.
-        My role was to facilitate the trade-off discussions and provide
-        delivery and capacity visibility.
-      </p>
-    </section>
-
-    <!-- 07: AI and metrics -->
-    <section id="analytics">
-      <div class="section-number">07 — METRICS, REPORTING AND BENEFITS REALISATION</div>
-      <h2>Using delivery information to improve visibility</h2>
-
-      <p>
-        I used delivery metrics and dashboards to support visibility into
-        campaign progress and benefits realisation. I also leveraged an
-        AI productivity suite across reporting and delivery information
-        activities.
-      </p>
-
-      <div class="responsibility-grid">
-        <div class="responsibility">
-          <strong>Report generation</strong>
-          <p>
-            Used AI-enabled productivity capabilities to support the
-            generation of delivery reports.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Information summaries</strong>
-          <p>
-            Summarised delivery information to make updates easier to
-            communicate and review.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Dashboard development</strong>
-          <p>
-            Built dashboards to provide visibility into delivery metrics
-            and program information.
-          </p>
-        </div>
-
-        <div class="responsibility">
-          <strong>Delivery trend analysis</strong>
-          <p>
-            Analysed delivery trends to support progress visibility and
-            benefits realisation discussions.
-          </p>
-        </div>
-      </div>
-
-      <p class="note">
-        AI productivity suite refers to the tools used for these activities;
-        no specific product or automated business outcome is implied.
-      </p>
-    </section>
-
-    <!-- 08: Outcomes -->
-    <section id="outcomes">
-      <div class="section-number">08 — DELIVERY OUTCOMES</div>
-      <h2>Creating structure and visibility across campaign delivery</h2>
-
-      <div class="metric-grid">
-        <div class="metric">
-          <strong>96%</strong>
-          <span>Reported on-time delivery performance</span>
-        </div>
-
-        <div class="metric">
-          <strong>35</strong>
-          <span>Approximate combined quarterly campaign volume across the two teams</span>
-        </div>
-
-        <div class="metric">
-          <strong>2</strong>
-          <span>Distinct retail banking teams supported</span>
-        </div>
-
-        <div class="metric">
-          <strong>4+</strong>
-          <span>Customer communication channels coordinated</span>
-        </div>
-      </div>
-
-      <p class="note">
-        The 96% figure is presented as reported delivery performance across
-        the relevant campaign delivery scope. It is not attributed to either
-        team individually.
-      </p>
-
-      <ul class="outcome-list">
-        <li>
-          Coordinated separate campaign pipelines for Unsecured Lending
-          and First Direct.
-        </li>
-        <li>
-          Connected Analytics, Data and Messaging activities through
-          milestone and dependency tracking.
-        </li>
-        <li>
-          Improved visibility of campaign progress, stakeholder approvals
-          and delivery commitments.
-        </li>
-        <li>
-          Facilitated capacity and prioritisation discussions when
-          mandatory ad hoc requests competed with planned work.
-        </li>
-        <li>
-          Supported reporting and benefits realisation visibility through
-          delivery metrics, dashboards and AI-enabled productivity tools.
-        </li>
-      </ul>
-    </section>
-
-    <!-- 09: Capabilities -->
-    <section id="capabilities">
-      <div class="section-number">09 — CAPABILITIES DEMONSTRATED</div>
-      <h2>Delivery leadership across business and technology</h2>
-
-      <div class="capability-tags">
-        <span>Program Delivery</span>
-        <span>Cross-functional Leadership</span>
-        <span>Quarterly Planning</span>
-        <span>Campaign Operations</span>
-        <span>Resource Planning</span>
-        <span>Capacity Trade-offs</span>
-        <span>Dependency Management</span>
-        <span>Stakeholder Governance</span>
-        <span>Data Readiness</span>
-        <span>Audit Coordination</span>
-        <span>Regulatory Approvals</span>
-        <span>Delivery Reporting</span>
-        <span>Benefits Realisation</span>
-        <span>AI-enabled Productivity</span>
-        <span>Jira</span>
-        <span>Monday.com</span>
-      </div>
-    </section>
-
-    <!-- 10: Learning -->
-    <section id="learning">
-      <div class="section-number">10 — KEY LEARNING</div>
-      <h2>Delivery leadership is about connecting the entire system</h2>
-
-      <div class="learning">
-        <p>
-          Campaign delivery is not just about tracking tasks or milestones.
-          It requires an understanding of how business requirements, audience
-          data, technology workstreams, customer communications, approvals
-          and resource constraints connect with one another.
-          My experience across Unsecured Lending and First Direct reinforced
-          the importance of creating transparency across these dependencies,
-          facilitating timely decisions and keeping delivery aligned with
-          business priorities.
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <div class="callout">
-        <h3>Beyond delivery</h3>
-        <p>
-          This experience strengthened my ability to lead complex,
-          cross-functional delivery environments where business priorities,
-          data dependencies, technology execution and governance must move
-          together.
-        </p>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>Trupti PI — Beyond Delivery</p>
-      <p>
-        <a href="index.html">Return to portfolio homepage</a>
+        Approximately 20 campaigns per quarter, with an
+        addressable customer base of around 1.2 million.
       </p>
     </div>
-  </footer>
+
+    <div class="card">
+      <h3>First Direct</h3>
+      <p>
+        Approximately 15 campaigns per quarter, with an
+        addressable customer base of around 1.2 million.
+      </p>
+    </div>
+  </div>
+
+  <div class="callout">
+    The 96% on-time delivery figure represents the overall
+    campaign delivery scope, not an individual team-level result.
+    The two addressable customer bases are shown separately and
+    should not be interpreted as a unique combined customer count.
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">MY RESPONSIBILITIES</p>
+  <h2>Bringing the campaign lifecycle together</h2>
+
+  <p class="lead">
+    I worked across business and delivery stakeholders to translate
+    campaign objectives into an executable plan, coordinate
+    dependencies and keep approvals and delivery commitments
+    visible throughout the lifecycle.
+  </p>
+
+  <div class="process">
+    <span class="step">Feasibility</span>
+    <span class="step">Campaign Brief</span>
+    <span class="step">Product Owner Sign-off</span>
+    <span class="step">Analytics Base Data</span>
+    <span class="step">CIM Data Build</span>
+    <span class="step">Audit</span>
+    <span class="step">Testing</span>
+    <span class="step">Deployment</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Planning and intake</h3>
+      <p>
+        Coordinated campaign feasibility, brief readiness,
+        Product Owner sign-off, delivery commitments and
+        stakeholder alignment.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Data coordination</h3>
+      <p>
+        Aligned Analytics and Data teams on base data,
+        customer inclusions and exclusions, segmentation,
+        CIM build activities and audit checkpoints.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Messaging coordination</h3>
+      <p>
+        Coordinated Marketing content inputs and Messaging
+        activities in AEM for email, SMS, MC and in-app
+        modal communications.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Approval and launch coordination</h3>
+      <p>
+        Tracked Legal and Compliance approvals, seed
+        communication verification by Product and Marketing,
+        final approvals and deployment readiness.
+      </p>
+    </div>
+  </div>
+
+  <div class="callout">
+    My responsibility was delivery coordination and follow-through.
+    The specialist Analytics, Data and Messaging teams performed
+    their respective technical build activities.
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">CROSS-FUNCTIONAL DELIVERY</p>
+  <h2>Connecting workstreams and stakeholders</h2>
+
+  <p class="lead">
+    Campaign delivery depended on multiple teams completing
+    connected activities in the right sequence. I coordinated
+    ownership, timelines, dependencies and approvals across:
+  </p>
+
+  <div class="grid three">
+    <div class="card">
+      <h3>Marketing</h3>
+      <p>Campaign objectives, briefs, content and business inputs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Product Owners</h3>
+      <p>Campaign sign-off, priorities and business decisions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Analytics</h3>
+      <p>Base data and campaign audience inputs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Data</h3>
+      <p>Customer segmentation, CIM build and audit coordination.</p>
+    </div>
+
+    <div class="card">
+      <h3>Messaging</h3>
+      <p>AEM content development and channel coordination.</p>
+    </div>
+
+    <div class="card">
+      <h3>Legal and Compliance</h3>
+      <p>Disclosures, mandatory reviews and required approvals.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">PRIORITIZATION AND TRADE-OFFS</p>
+  <h2>Managing competing campaign commitments</h2>
+
+  <p class="lead">
+    The quarterly campaign pipeline sometimes had to accommodate
+    mandatory ad hoc requests. These requests could compete with
+    already planned work for the same delivery capacity.
+  </p>
+
+  <ul>
+    <li>Facilitated discussions with stakeholders to understand the urgency and business requirement.</li>
+    <li>Reviewed existing commitments and resource availability with the relevant teams.</li>
+    <li>Made delivery implications and potential trade-offs visible.</li>
+    <li>Presented options and recommendations to support prioritization discussions.</li>
+    <li>Worked with Product Owners, who retained the final prioritization decisions.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <p class="eyebrow">CHANGE ADOPTION</p>
+  <h2>Supporting the move from Jira to Monday.com</h2>
+
+  <p class="lead">
+    Alongside campaign delivery, I supported the adoption of
+    Monday.com within the Unsecured Lending team of 20 people.
+    The change involved moving the team's delivery tracking
+    practices from Jira to Monday.com.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Team enablement</h3>
+      <p>
+        Conducted training sessions to help team members
+        understand and use the new platform.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Adoption support</h3>
+      <p>
+        Helped resolve user questions and practical issues
+        encountered during the transition, supporting
+        the team's adoption of the new way of working.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">DIGITAL PRODUCTIVITY</p>
+  <h2>Using AI to improve delivery visibility</h2>
+
+  <p class="lead">
+    I used an AI productivity suite to support report generation,
+    summarize delivery information, prepare dashboards and
+    analyze delivery trends. This helped make delivery information
+    easier to review and communicate.
+  </p>
+</section>
+
+<section class="section">
+  <p class="eyebrow">SELECTED CAMPAIGN INITIATIVES</p>
+  <h2>Examples of campaign work coordinated</h2>
+
+  <div class="grid three">
+    <div class="card">
+      <h3>Rewards Points</h3>
+      <p>Customer rewards-related campaign delivery.</p>
+    </div>
+
+    <div class="card">
+      <h3>Installment Plan</h3>
+      <p>Campaign coordination for installment plan initiatives.</p>
+    </div>
+
+    <div class="card">
+      <h3>Simplification</h3>
+      <p>Customer communication related to simplification initiatives.</p>
+    </div>
+
+    <div class="card">
+      <h3>Digital Wallet</h3>
+      <p>Card on Its Way customer communication.</p>
+    </div>
+
+    <div class="card">
+      <h3>Service Disruption</h3>
+      <p>Customer communication for service disruption scenarios.</p>
+    </div>
+
+    <div class="card">
+      <h3>30- and 60-day Harmonisation</h3>
+      <p>Coordination of harmonisation-related campaign initiatives.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">CAPABILITIES DEMONSTRATED</p>
+
+  <div class="grid three">
+    <div class="card">
+      <h3>Delivery Leadership</h3>
+      <p>Planning, execution coordination and commitment tracking.</p>
+    </div>
+
+    <div class="card">
+      <h3>Stakeholder Alignment</h3>
+      <p>Coordination across business, data, technology and control teams.</p>
+    </div>
+
+    <div class="card">
+      <h3>Governance</h3>
+      <p>Milestones, approvals, dependencies and delivery visibility.</p>
+    </div>
+
+    <div class="card">
+      <h3>Prioritization</h3>
+      <p>Capacity discussions, competing requests and trade-off analysis.</p>
+    </div>
+
+    <div class="card">
+      <h3>Change Management</h3>
+      <p>Platform rollout training and user adoption support.</p>
+    </div>
+
+    <div class="card">
+      <h3>Continuous Improvement</h3>
+      <p>AI-supported reporting and delivery trend analysis.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© Trupti PI · Beyond Delivery</p>
+    <div class="footerlinks">
+      <a href="jpmc.html">JPMC Wealth</a>
+      <a href="jpmc-aws.html">JPMC AWS</a>
+      <a href="hsbc.html">HSBC</a>
+      <a href="accenture.html">Accenture</a>
+      <a href="here.html">HERE</a>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
