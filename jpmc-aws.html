@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Coordinating an 18-application Gaia to AWS migration — Trupti PI portfolio">
+<title>Gaia to AWS Migration | Trupti PI</title>
+
+<style>
+:root {
+  --navy: #14263d;
+  --ink: #273746;
+  --muted: #687582;
+  --paper: #f5f1e9;
+  --card: #fffdf9;
+  --line: #e5ded2;
+  --gold: #c6a77a;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 Inter, Arial, sans-serif;
+}
+
+a { color: inherit; }
+
+.wrap {
+  width: min(1120px, calc(100% - 40px));
+  margin: auto;
+}
+
+header, .hero, footer {
+  background: var(--navy);
+  color: #fff;
+}
+
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff22;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-decoration: none;
+}
+
+.brand span { color: var(--gold); }
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a, .footerlinks a {
+  color: #e8edf1;
+  text-decoration: none;
+  font-size: .9rem;
+}
+
+.hero { padding: 76px 0 78px; }
+
+.eyebrow {
+  color: var(--gold);
+  font-size: .73rem;
+  letter-spacing: .16em;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  max-width: 900px;
+  margin: 0 0 18px;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.15;
+  color: var(--navy);
+  margin: 0 0 15px;
+  letter-spacing: -.03em;
+}
+
+h3 {
+  color: var(--navy);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+p { margin: 0 0 14px; }
+
+.intro {
+  max-width: 790px;
+  color: #e2e8ed;
+  font-size: 1.1rem;
+}
+
+.pills {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.pill {
+  border: 1px solid #ffffff44;
+  border-radius: 99px;
+  padding: 5px 12px;
+  font-size: .8rem;
+  color: #f4eee5;
+}
+
+main { padding: 52px 0 76px; }
+
+.section { margin-bottom: 52px; }
+
+.lead {
+  max-width: 800px;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 23px;
+  box-shadow: 0 7px 22px #1c2c3a08;
+}
+
+.card p { color: var(--muted); }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.fact {
+  background: #ffffff12;
+  border: 1px solid #ffffff28;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.fact strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.fact span {
+  font-size: .8rem;
+  color: #dce3e9;
+}
+
+.callout {
+  background: #eee7dc;
+  border-left: 3px solid var(--gold);
+  padding: 15px 18px;
+  border-radius: 0 10px 10px 0;
+  margin: 20px 0;
+}
+
+.muted { color: var(--muted); }
+
+ul {
+  padding-left: 21px;
+  margin: 10px 0;
+}
+
+li { margin: 7px 0; }
+
+footer { padding: 27px 0; }
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.foot p {
+  margin: 0;
+  color: #cbd4dc;
+  font-size: .87rem;
+}
+
+.footerlinks {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav { gap: 12px; }
+
+  .hero { padding: 56px 0; }
+
+  .grid, .three {
+    grid-template-columns: 1fr;
+  }
+
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wrap { width: calc(100% - 30px); }
+
+  main { padding: 40px 0 58px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      TRUPTI <span>PI</span> — BEYOND DELIVERY
+    </a>
+
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#work">Selected Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">JPMC · CLOUD MIGRATION</p>
+
+    <h1>Coordinating an 18-application Gaia to AWS migration</h1>
+
+    <p class="intro">
+      Scrum Master for a five-member engineering team responsible
+      for sequentially migrating 18 legacy applications from Gaia to AWS.
+    </p>
+
+    <div class="pills">
+      <span class="pill">Scrum Master</span>
+      <span class="pill">18 applications</span>
+      <span class="pill">Q3 2022 target</span>
+    </div>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+
+<section class="section">
+  <p class="eyebrow">PROJECT CONTEXT</p>
+  <h2>Sequential migration of legacy applications</h2>
+
+  <p class="lead">
+    A five-member engineering team was responsible for migrating
+    18 legacy applications from Gaia to AWS. Applications were
+    scheduled sequentially, each with its own planned dates,
+    against an overall Q3 2022 target deadline.
+  </p>
+
+  <div class="facts">
+    <div class="fact">
+      <strong>18</strong>
+      <span>Legacy applications in scope</span>
+    </div>
+
+    <div class="fact">
+      <strong>5</strong>
+      <span>Engineering team members</span>
+    </div>
+
+    <div class="fact">
+      <strong>Q3 2022</strong>
+      <span>Target deadline</span>
+    </div>
+
+    <div class="fact">
+      <strong>Scrum Master</strong>
+      <span>My role</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">MY ROLE</p>
+  <h2>Scrum Master for the migration team</h2>
+
+  <ul>
+    <li>Facilitated Agile ceremonies and supported sprint execution for the five-member engineering team.</li>
+    <li>Helped maintain focus on the sequential migration schedule and individual application dates.</li>
+    <li>Tracked blockers, risks and dependencies and coordinated follow-up with relevant stakeholders.</li>
+    <li>Maintained visibility of progress against the Q3 2022 target.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <p class="eyebrow">DELIVERY TRACKING</p>
+  <h2>Connecting engineering tasks to stakeholder timelines</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Jira — team-level tracking</h3>
+      <p>
+        Jira was used to track the team's work and migration tasks
+        during execution.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Excel — application-level view</h3>
+      <p>
+        I maintained an Excel tracker with a separate sheet for
+        each application. The tracker broke work down into screens
+        and their components, mapped each item to planned dates,
+        and showed actual completion status against plan.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="callout">
+    The application-wise tracker gave stakeholders a more detailed
+    view than sprint task tracking alone.
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">PROJECT GOVERNANCE</p>
+  <h2>Project Working Group discussions</h2>
+
+  <p class="lead">
+    I facilitated Project Working Group calls involving JPMC
+    Vice Presidents and Executive Directors responsible for
+    the migration. The application-level tracker supported
+    progress reviews, schedule-variance discussions and
+    visibility of blockers and actions.
+  </p>
+</section>
+
+<section class="section">
+  <p class="eyebrow">OUTCOME</p>
+  <h2>Progress across the 18-application scope</h2>
+
+  <p class="lead">
+    Most of the applications had been migrated from Gaia to AWS
+    during my tenure. The migration was planned against an overall
+    Q3 2022 target deadline.
+  </p>
+</section>
+
+<section class="section">
+  <p class="eyebrow">CAPABILITIES</p>
+
+  <div class="grid three">
+
+    <div class="card">
+      <h3>Agile Delivery</h3>
+      <p>Scrum facilitation for a small engineering team.</p>
+    </div>
+
+    <div class="card">
+      <h3>Migration Tracking</h3>
+      <p>Application, screen and component-level schedule visibility.</p>
+    </div>
+
+    <div class="card">
+      <h3>Senior Stakeholder Governance</h3>
+      <p>Project Working Group facilitation and progress communication.</p>
+    </div>
+
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© Trupti PI · Beyond Delivery</p>
+
+    <div class="footerlinks">
+      <a href="jpmc.html">JPMC Wealth</a>
+      <a href="jpmc-aws.html">JPMC AWS</a>
+      <a href="hsbc.html">HSBC</a>
+      <a href="accenture.html">Accenture</a>
+      <a href="here.html">HERE</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
