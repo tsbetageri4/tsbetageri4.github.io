@@ -51,6 +51,7 @@
       background: var(--navy);
       color: white;
       padding: 20px 0;
+      border-bottom: 1px solid rgba(255,255,255,.15);
     }
 
     .nav {
@@ -86,10 +87,12 @@
       color: var(--gold);
     }
 
+    /* HERO */
+
     .hero {
       background: var(--navy);
       color: white;
-      padding: 95px 0 100px;
+      padding: 85px 0 90px;
     }
 
     .eyebrow {
@@ -98,14 +101,16 @@
       letter-spacing: 2px;
       font-size: 12px;
       font-weight: bold;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     h1 {
-      font-size: clamp(42px, 6vw, 68px);
-      line-height: 1.08;
-      max-width: 850px;
+      font-size: clamp(30px, 3vw, 44px);
+      line-height: 1.2;
+      max-width: none;
+      white-space: nowrap;
       margin-bottom: 25px;
+      letter-spacing: -1.2px;
     }
 
     .hero-intro {
@@ -125,7 +130,7 @@
 
     .hero-description {
       color: #d8e0e9;
-      max-width: 760px;
+      max-width: 780px;
       font-size: 15px;
     }
 
@@ -170,6 +175,8 @@
       font-size: 13px;
     }
 
+    /* GENERAL SECTIONS */
+
     section {
       padding: 75px 0;
     }
@@ -190,6 +197,8 @@
       max-width: 760px;
     }
 
+    /* ABOUT */
+
     .about-card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -207,6 +216,8 @@
     .about-card p:last-child {
       margin-bottom: 0;
     }
+
+    /* CAPABILITIES */
 
     .capability-grid {
       display: grid;
@@ -260,6 +271,8 @@
       color: var(--ink);
     }
 
+    /* CASE STUDIES */
+
     .case-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -310,6 +323,8 @@
     .case-link:hover {
       color: #987a50;
     }
+
+    /* AI GOVERNANCE */
 
     .governance-section {
       background: var(--navy);
@@ -363,6 +378,8 @@
       letter-spacing: .5px;
     }
 
+    /* APPROACH */
+
     .approach-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -386,6 +403,8 @@
       color: var(--muted);
       font-size: 14px;
     }
+
+    /* CONTACT */
 
     .contact-panel {
       background: var(--card);
@@ -414,6 +433,8 @@
       padding-bottom: 3px;
     }
 
+    /* FOOTER */
+
     footer {
       background: var(--navy);
       color: white;
@@ -437,10 +458,23 @@
       color: var(--gold);
     }
 
+    /* RESPONSIVE */
+
+    @media (max-width: 1199px) {
+      h1 {
+        white-space: normal;
+        max-width: 850px;
+      }
+    }
+
     @media (max-width: 800px) {
       .capability-grid,
       .approach-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero {
+        padding: 70px 0 80px;
       }
     }
 
@@ -453,7 +487,16 @@
       }
 
       .hero {
-        padding: 65px 0 75px;
+        padding: 60px 0 70px;
+      }
+
+      h1 {
+        font-size: clamp(32px, 9vw, 44px);
+        white-space: normal;
+      }
+
+      .hero-intro {
+        font-size: 17px;
       }
 
       section {
@@ -479,7 +522,9 @@
 
   <header>
     <div class="container nav">
-      <a class="brand" href="index.html">TRUPTI PI <span>— BEYOND DELIVERY</span></a>
+      <a class="brand" href="index.html">
+        TRUPTI PI <span>— BEYOND DELIVERY</span>
+      </a>
 
       <nav>
         <a href="#about">About</a>
@@ -889,6 +934,8 @@
     </section>
 
   </main>
+
+  <!-- FOOTER -->
 
   <footer>
     <div class="container">
