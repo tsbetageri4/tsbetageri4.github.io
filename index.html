@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -16,59 +17,37 @@
 --line:#e5ded2;
 --gold:#c6a77a;
 }
-
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
-
 body {
 margin:0;
 background:var(--paper);
 color:var(--ink);
 font:16px/1.65 Inter,Arial,sans-serif;
 }
-
 a { color:inherit; }
 .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
-
-header,.hero,footer {
-background:var(--navy);
-color:#fff;
-}
-
-header {
-padding:20px 0;
-border-bottom:1px solid #ffffff22;
-}
-
+header,.hero,footer { background:var(--navy); color:#fff; }
+header { padding:20px 0; border-bottom:1px solid #ffffff22; }
 .nav {
 display:flex;
 justify-content:space-between;
 align-items:center;
 gap:20px;
 }
-
 .brand {
 font-weight:800;
 letter-spacing:.05em;
 text-decoration:none;
 }
-
 .brand span { color:var(--gold); }
-
-nav {
-display:flex;
-gap:18px;
-flex-wrap:wrap;
-}
-
+nav { display:flex; gap:18px; flex-wrap:wrap; }
 nav a,.footerlinks a {
 color:#e8edf1;
 text-decoration:none;
 font-size:.9rem;
 }
-
 .hero { padding:76px 0 78px; }
-
 .eyebrow {
 color:var(--gold);
 font-size:.73rem;
@@ -77,7 +56,6 @@ font-weight:800;
 text-transform:uppercase;
 margin:0 0 14px;
 }
-
 h1 {
 font-size:clamp(2.4rem,6vw,4.5rem);
 line-height:1.06;
@@ -85,7 +63,6 @@ letter-spacing:-.045em;
 max-width:900px;
 margin:0 0 18px;
 }
-
 h2 {
 font-size:clamp(1.7rem,3vw,2.3rem);
 line-height:1.15;
@@ -93,29 +70,24 @@ color:var(--navy);
 margin:0 0 15px;
 letter-spacing:-.03em;
 }
-
 h3 {
 color:var(--navy);
 font-size:1.15rem;
 line-height:1.3;
 margin:0 0 8px;
 }
-
 p { margin:0 0 14px; }
-
 .intro {
 max-width:790px;
 color:#e2e8ed;
 font-size:1.1rem;
 }
-
 .pills {
 display:flex;
 gap:9px;
 flex-wrap:wrap;
 margin-top:25px;
 }
-
 .pill {
 border:1px solid #ffffff44;
 border-radius:99px;
@@ -123,26 +95,19 @@ padding:5px 12px;
 font-size:.8rem;
 color:#f4eee5;
 }
-
 main { padding:52px 0 76px; }
 .section { margin-bottom:52px; }
-
 .lead {
 max-width:800px;
 color:var(--muted);
 margin-bottom:22px;
 }
-
 .grid {
 display:grid;
 grid-template-columns:repeat(2,minmax(0,1fr));
 gap:18px;
 }
-
-.three {
-grid-template-columns:repeat(3,minmax(0,1fr));
-}
-
+.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
 .card {
 background:var(--card);
 border:1px solid var(--line);
@@ -150,9 +115,7 @@ border-radius:15px;
 padding:23px;
 box-shadow:0 7px 22px #1c2c3a08;
 }
-
 .card p { color:var(--muted); }
-
 .top {
 display:flex;
 justify-content:space-between;
@@ -160,14 +123,12 @@ gap:12px;
 align-items:center;
 margin-bottom:14px;
 }
-
 .num {
 font-size:.77rem;
 color:#92744e;
 font-weight:800;
 letter-spacing:.1em;
 }
-
 .tag {
 font-size:.7rem;
 text-transform:uppercase;
@@ -177,7 +138,6 @@ background:#f0e8dc;
 border-radius:99px;
 padding:5px 9px;
 }
-
 .link {
 display:inline-block;
 color:var(--navy);
@@ -187,7 +147,6 @@ border-bottom:1px solid var(--gold);
 padding-bottom:2px;
 margin-top:8px;
 }
-
 .callout {
 background:#eee7dc;
 border-left:3px solid var(--gold);
@@ -195,35 +154,50 @@ padding:15px 18px;
 border-radius:0 10px 10px 0;
 margin:20px 0;
 }
-
 .muted { color:var(--muted); }
-
+.contact-links {
+display:flex;
+flex-wrap:wrap;
+gap:14px;
+margin-top:22px;
+}
+.contact-link {
+display:inline-block;
+background:var(--card);
+border:1px solid var(--line);
+border-radius:12px;
+padding:14px 18px;
+text-decoration:none;
+color:var(--navy);
+font-weight:700;
+overflow-wrap:anywhere;
+}
+.contact-link span {
+display:block;
+font-size:.75rem;
+color:var(--muted);
+font-weight:500;
+margin-bottom:3px;
+}
 footer { padding:27px 0; }
-
 .foot {
 display:flex;
 justify-content:space-between;
 gap:18px;
 flex-wrap:wrap;
 }
-
 .foot p {
 margin:0;
 color:#cbd4dc;
 font-size:.87rem;
 }
-
 .footerlinks {
 display:flex;
 gap:15px;
 flex-wrap:wrap;
 }
-
 @media(max-width:760px) {
-.nav {
-align-items:flex-start;
-flex-direction:column;
-}
+.nav { align-items:flex-start; flex-direction:column; }
 nav { gap:12px; }
 .hero { padding:56px 0; }
 .grid,.three { grid-template-columns:1fr; }
@@ -240,7 +214,6 @@ main { padding:40px 0 58px; }
 <a class="brand" href="index.html">
 TRUPTI <span>PI</span> — BEYOND DELIVERY
 </a>
-
 <nav>
 <a href="#about">About</a>
 <a href="#expertise">Expertise</a>
@@ -253,13 +226,10 @@ TRUPTI <span>PI</span> — BEYOND DELIVERY
 <section class="hero">
 <div class="wrap">
 <p class="eyebrow">TRUPTI PI · PROFESSIONAL PORTFOLIO</p>
-
 <h1>Beyond Delivery</h1>
-
 <p class="intro">
 I connect people, plans and execution to bring clarity to complex technology and business initiatives.
 </p>
-
 <div class="pills">
 <span class="pill">Technology Delivery</span>
 <span class="pill">Transformation</span>
@@ -273,13 +243,10 @@ I connect people, plans and execution to bring clarity to complex technology and
 
 <section class="section" id="about">
 <p class="eyebrow">ABOUT</p>
-
 <h2>Turning complex work into clear, coordinated delivery.</h2>
-
 <p class="lead">
 I bring experience across technology delivery, Agile team facilitation, cloud migration, retail banking initiatives, PMO, operational governance and geographic technology. My work has focused on creating delivery structure, improving visibility, coordinating stakeholders and helping teams move work forward.
 </p>
-
 <div class="callout">
 My approach is practical: understand the work, make dependencies visible, create a realistic plan, keep stakeholders informed and help teams resolve what gets in the way.
 </div>
@@ -287,53 +254,41 @@ My approach is practical: understand the work, make dependencies visible, create
 
 <section class="section" id="expertise">
 <p class="eyebrow">EXPERTISE</p>
-
 <h2>Where I contribute</h2>
-
 <div class="grid three">
-
 <div class="card">
 <h3>Technology Delivery</h3>
 <p>Agile delivery, sprint facilitation, dependency and blocker management.</p>
 </div>
-
 <div class="card">
 <h3>Transformation Coordination</h3>
 <p>Cloud migration planning, work breakdown, milestones and delivery tracking.</p>
 </div>
-
 <div class="card">
 <h3>Governance and Controls</h3>
 <p>PMO, financial tracking, change governance, compliance and stakeholder reporting.</p>
 </div>
-
 <div class="card">
 <h3>Change Adoption</h3>
 <p>Platform rollout support, user training, adoption issue resolution and onboarding.</p>
 </div>
-
 <div class="card">
 <h3>Resource Management</h3>
 <p>Resource requirement documentation, tagging, onboarding, access and workspace readiness.</p>
 </div>
-
 <div class="card">
 <h3>Delivery Tools</h3>
 <p>Jira administration, workflows, dashboards, reporting and Monday.com adoption.</p>
 </div>
-
 </div>
 </section>
 
 <section class="section" id="work">
 <p class="eyebrow">SELECTED EXPERIENCE</p>
-
 <h2>Explore my case studies</h2>
-
 <p class="lead">
 Each case study explains the engagement context, my responsibilities, delivery approach and outcomes.
 </p>
-
 <div class="grid">
 
 <div class="card">
@@ -341,13 +296,8 @@ Each case study explains the engagement context, my responsibilities, delivery a
 <span class="num">01 · JPMC</span>
 <span class="tag">Case study</span>
 </div>
-
 <h3>Wealth Management Technology Delivery</h3>
-
-<p>
-Scrum Master for a backend engineering team within a wider multi-team wealth management technology portfolio.
-</p>
-
+<p>Scrum Master for a backend engineering team within a wider multi-team wealth management technology portfolio.</p>
 <a class="link" href="jpmc.html">View case study →</a>
 </div>
 
@@ -356,13 +306,8 @@ Scrum Master for a backend engineering team within a wider multi-team wealth man
 <span class="num">02 · JPMC</span>
 <span class="tag">Case study</span>
 </div>
-
 <h3>Gaia to AWS Cloud Migration</h3>
-
-<p>
-Scrum Master for a five-member team that migrated 18 legacy applications from Gaia to AWS.
-</p>
-
+<p>Scrum Master for a five-member team that migrated 18 legacy applications from Gaia to AWS.</p>
 <a class="link" href="jpmc-aws.html">View case study →</a>
 </div>
 
@@ -371,13 +316,8 @@ Scrum Master for a five-member team that migrated 18 legacy applications from Ga
 <span class="num">03 · HSBC</span>
 <span class="tag">Case study</span>
 </div>
-
 <h3>Retail Banking Delivery and Change Adoption</h3>
-
-<p>
-Campaign delivery across Unsecured Lending and First Direct, plus Jira-to-Monday.com adoption for a 20-member team.
-</p>
-
+<p>Campaign delivery across Unsecured Lending and First Direct, plus Jira-to-Monday.com adoption for a 20-member team.</p>
 <a class="link" href="hsbc.html">View case study →</a>
 </div>
 
@@ -386,13 +326,8 @@ Campaign delivery across Unsecured Lending and First Direct, plus Jira-to-Monday
 <span class="num">04 · ACCENTURE</span>
 <span class="tag">Case study</span>
 </div>
-
 <h3>Enterprise PMO, Resource and SAP Governance</h3>
-
-<p>
-Distinct client engagements across Philips, DuPont and FMC, alongside Jira administration and L2 operations.
-</p>
-
+<p>Distinct client engagements across Philips, DuPont and FMC, alongside Jira administration and L2 operations.</p>
 <a class="link" href="accenture.html">View case study →</a>
 </div>
 
@@ -401,13 +336,8 @@ Distinct client engagements across Philips, DuPont and FMC, alongside Jira admin
 <span class="num">05 · HERE TECHNOLOGIES</span>
 <span class="tag">Case study</span>
 </div>
-
 <h3>Map Production and Agile Project Coordination</h3>
-
-<p>
-Geographic data production, map updates, navigation systems and project coordination.
-</p>
-
+<p>Geographic data production, map updates, navigation systems and project coordination.</p>
 <a class="link" href="here.html">View case study →</a>
 </div>
 
@@ -416,16 +346,30 @@ Geographic data production, map updates, navigation systems and project coordina
 
 <section class="section" id="contact">
 <p class="eyebrow">CONTACT</p>
-
 <h2>Let's talk about delivery and transformation.</h2>
-
 <p class="lead">
 I’m interested in opportunities across Technical Program Management, Technology Transformation, Delivery Governance and Change Management.
 </p>
 
-<p class="muted">
-Add your preferred email address to the contact link before publishing.
-</p>
+<div class="contact-links">
+<a class="contact-link" href="mailto:tsbetageri4@gmail.com">
+<span>Email</span>
+tsbetageri4@gmail.com
+</a>
+
+<a class="contact-link" href="tel:+919892050398">
+<span>Phone</span>
++91 9892050398
+</a>
+
+<a class="contact-link"
+href="https://www.linkedin.com/in/trupti-p-i-b6273a70/"
+target="_blank"
+rel="noopener noreferrer">
+<span>LinkedIn</span>
+Connect on LinkedIn ↗
+</a>
+</div>
 </section>
 
 </div>
@@ -433,9 +377,7 @@ Add your preferred email address to the contact link before publishing.
 
 <footer>
 <div class="wrap foot">
-
 <p>© Trupti PI · Beyond Delivery</p>
-
 <div class="footerlinks">
 <a href="jpmc.html">JPMC Wealth</a>
 <a href="jpmc-aws.html">JPMC AWS</a>
@@ -443,7 +385,6 @@ Add your preferred email address to the contact link before publishing.
 <a href="accenture.html">Accenture</a>
 <a href="here.html">HERE</a>
 </div>
-
 </div>
 </footer>
 
