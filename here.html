@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HERE Technologies | Trupti PI — Beyond Delivery</title>
+  <meta name="description" content="HERE Technologies experience across digital map production, geographic data quality, Agile Scrum and project coordination.">
+
+  <style>
+    :root {
+      --navy: #14263d;
+      --beige: #f5f1e9;
+      --card: #fffdf9;
+      --gold: #c6a77a;
+      --text: #293548;
+      --muted: #687386;
+      --line: #e5ded2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--beige);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 20px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    nav a {
+      color: #e9edf2;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 75px 0 85px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.12;
+      max-width: 850px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #d8e0e9;
+      max-width: 780px;
+      font-size: 17px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      color: #e5eaf0;
+      font-size: 14px;
+    }
+
+    .meta strong {
+      color: var(--gold);
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    .intro {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 30px;
+      margin-top: -35px;
+      position: relative;
+    }
+
+    .intro p {
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .full-card {
+      grid-column: 1 / -1;
+    }
+
+    .highlight {
+      background: var(--navy);
+      color: white;
+      border-radius: 14px;
+      padding: 35px;
+      margin-top: 28px;
+    }
+
+    .highlight h2 {
+      color: white;
+      font-size: 25px;
+      margin-bottom: 14px;
+    }
+
+    .highlight p {
+      color: #d8e0e9;
+    }
+
+    .highlight ul {
+      margin-top: 15px;
+      color: #e8edf3;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--navy);
+      font-weight: bold;
+      margin-top: 25px;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 4px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 35px 0;
+      margin-top: 30px;
+    }
+
+    footer p {
+      color: #d8e0e9;
+      font-size: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 18px;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .full-card {
+        grid-column: auto;
+      }
+
+      .hero {
+        padding: 55px 0 65px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      .intro,
+      .card {
+        padding: 22px;
+      }
+
+      nav {
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">Trupti PI <span>— Beyond Delivery</span></a>
+      <nav>
+        <a href="index.html#about">About</a>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#work">Case Studies</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Professional Experience · HERE Technologies</div>
+
+        <h1>Building the digital map experience, one data point at a time.</h1>
+
+        <p>
+          My early career at HERE Technologies combined geographic data
+          production with project coordination. I worked on Western Europe
+          map data and contributed to navigation solutions, while gradually
+          taking on responsibilities around planning, Agile coordination,
+          quality and team collaboration.
+        </p>
+
+        <div class="meta">
+          <div>
+            <strong>Designation</strong>
+            Senior Geographic Technician
+          </div>
+
+          <div>
+            <strong>Duration</strong>
+            June 2011 – April 2015
+          </div>
+
+          <div>
+            <strong>Functional Areas</strong>
+            Map Production · Project Coordination
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="intro">
+        <p>
+          This role gave me an understanding of how location data becomes
+          a product that people rely on every day. Beyond map production,
+          I worked with teams to coordinate project activities, track
+          progress, maintain data integrity and support delivery through
+          Agile Scrum practices.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Map Production</div>
+        <h2>Creating and maintaining digital map data</h2>
+        <p>
+          Contributed to map production for Western Europe, supporting
+          digital mapping experiences across mobile, desktop and
+          in-dash navigation environments.
+        </p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Western Europe Map Production</h3>
+          <p>
+            Worked on geographic data used in HERE Maps, helping maintain
+            map information that was delivered through mobile and desktop
+            experiences.
+          </p>
+          <ul>
+            <li>Created and updated digital map data for Western Europe.</li>
+            <li>Worked on map information intended for near-real-time updates.</li>
+            <li>Focused on data integrity and accuracy during map production.</li>
+            <li>Researched and investigated data-related issues to support quality.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>In-Dash Navigation Systems</h3>
+          <p>
+            Contributed to Fully Integrated In-Dash Navigation Systems
+            developed for high-profile customers.
+          </p>
+          <ul>
+            <li>Worked with cross-functional teams in an Agile Scrum environment.</li>
+            <li>Supported coordination of project activities and delivery requirements.</li>
+            <li>Worked with user stories, design documentation and issue tracking.</li>
+            <li>Contributed to maintaining data quality for navigation solutions.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Project Coordination</div>
+        <h2>From project planning to delivery coordination</h2>
+        <p>
+          Alongside my geographic technician responsibilities, I took on
+          project coordination activities to help teams plan work, track
+          progress and stay aligned on delivery.
+        </p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Planning and Work Breakdown</h3>
+          <ul>
+            <li>Prepared project plans and Work Breakdown Structures (WBS).</li>
+            <li>Supported project activities from kick-off through closure.</li>
+            <li>Coordinated requirements and delivery dependencies.</li>
+            <li>Tracked planned activities and progress against project commitments.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Agile Scrum Coordination</h3>
+          <ul>
+            <li>Tracked Jira issues and user stories.</li>
+            <li>Participated in Scrum meetings and team discussions.</li>
+            <li>Coordinated with stakeholders to understand requirements.</li>
+            <li>Followed up on work items and delivery dependencies.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Reporting and Data Integrity</h3>
+          <ul>
+            <li>Prepared KPI reports to provide visibility into project progress.</li>
+            <li>Researched data integrity issues and supported their investigation.</li>
+            <li>Maintained project and delivery documentation.</li>
+            <li>Helped communicate progress and issues to relevant stakeholders.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Team Enablement</h3>
+          <ul>
+            <li>Supported training and knowledge sharing within the team.</li>
+            <li>Mentored junior team members.</li>
+            <li>Helped team members understand processes and work expectations.</li>
+            <li>Encouraged collaboration and consistency in execution.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="highlight">
+        <h2>What this experience shaped</h2>
+        <p>
+          HERE Technologies was where I developed my foundation in
+          technology delivery. It helped me understand the connection
+          between the quality of the underlying data, the people producing
+          it and the coordination required to deliver a dependable product.
+        </p>
+
+        <ul>
+          <li>Digital map production and geographic data quality.</li>
+          <li>Project planning, WBS and delivery tracking.</li>
+          <li>Agile Scrum collaboration and Jira-based coordination.</li>
+          <li>Stakeholder communication and KPI reporting.</li>
+          <li>Training, mentoring and team enablement.</li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="index.html#work">← Back to all case studies</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Trupti PI — Beyond Delivery</strong></p>
+      <p>Connecting technology, people, governance and execution.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="jpmc.html">JPMC Wealth Management</a>
+        <a href="jpmc-aws.html">JPMC AWS Migration</a>
+        <a href="hsbc.html">HSBC</a>
+        <a href="accenture.html">Accenture</a>
+        <a href="here.html">HERE Technologies</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
